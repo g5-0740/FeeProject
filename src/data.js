@@ -1,0 +1,24 @@
+export const opportunities = [
+ {id:1,title:"Frontend Developer Intern",company:"PixelNest Studio",category:"Frontend",mode:"Remote",stipend:"₹8,000–12,000 / month",duration:"8 weeks",level:"Beginner friendly",skills:["HTML","CSS","JavaScript"],year:"1st year+",deadline:"2026-11-20",description:"Help build responsive landing pages and small interactive website features.",verified:true,applyUrl:"https://example.com/apply/frontend"},
+ {id:2,title:"UI/UX Design Intern",company:"Mosaic Labs",category:"Design",mode:"Hybrid",stipend:"₹6,000 / month",duration:"10 weeks",level:"Beginner friendly",skills:["Figma","Wireframing","Communication"],year:"1st year+",deadline:"2026-11-14",description:"Assist with wireframes, user flows, and simple interface prototypes.",verified:false,applyUrl:"https://example.com/apply/design"},
+ {id:3,title:"React Developer Intern",company:"OrbitWorks",category:"Frontend",mode:"Remote",stipend:"₹12,000–18,000 / month",duration:"12 weeks",level:"Some experience",skills:["JavaScript","React","Git"],year:"2nd year+",deadline:"2026-11-28",description:"Build reusable React components and work with API-driven interfaces.",verified:true,applyUrl:"https://example.com/apply/react"},
+ {id:4,title:"Data Analyst Trainee",company:"Northstar Insights",category:"Data",mode:"On-site",stipend:"₹9,000 / month",duration:"8 weeks",level:"Beginner friendly",skills:["Excel","SQL","Problem solving"],year:"1st year+",deadline:"2026-11-09",description:"Support simple data cleaning, spreadsheet analysis, and reporting tasks.",verified:true,applyUrl:"https://example.com/apply/data"},
+ {id:5,title:"Python Automation Intern",company:"TinyTask Tech",category:"Software",mode:"Remote",stipend:"₹7,500 / month",duration:"6 weeks",level:"Beginner friendly",skills:["Python","Logic","Git"],year:"1st year+",deadline:"2026-12-02",description:"Create small scripts to automate repetitive team workflows.",verified:false,applyUrl:"https://example.com/apply/python"},
+ {id:6,title:"Content & Community Intern",company:"CampusLoop",category:"Marketing",mode:"Hybrid",stipend:"₹5,000 / month",duration:"6 weeks",level:"Beginner friendly",skills:["Writing","Social media","Communication"],year:"Any year",deadline:"2026-11-24",description:"Help create student-focused content and support community activities.",verified:true,applyUrl:"https://example.com/apply/community"}
+];
+
+export const roadmapTasks = [
+ {id:"goal",week:"START HERE",title:"Choose your career direction",detail:"Pick a path that you want to explore.",type:"Explore"},
+ {id:"js",week:"WEEK 1",title:"Practise JavaScript fundamentals",detail:"Variables, conditions, loops, functions, and arrays.",type:"Learn"},
+ {id:"dom",week:"WEEK 2",title:"Build an interactive mini page",detail:"Use events and DOM concepts to make a page respond to users.",type:"Build"},
+ {id:"git",week:"WEEK 3",title:"Publish a project on GitHub",detail:"Add a clear README and share the project link.",type:"Showcase"},
+ {id:"resume",week:"WEEK 4",title:"Update your resume",detail:"Describe your real skills and project contributions clearly.",type:"Prepare"},
+ {id:"apply",week:"NEXT STEP",title:"Apply to a suitable opportunity",detail:"Check eligibility and tailor your application.",type:"Apply"}
+];
+
+export const projects = [
+ {id:"expense",title:"Pocket Expense Tracker",tag:"JavaScript",level:"Beginner",time:"3–5 hours",description:"Build a small tracker to add expenses, show totals, and filter transactions.",skills:["Forms","Arrays","State"],tasks:["Create the expense form","Add transactions to a list","Calculate the total","Add a category filter"]},
+ {id:"portfolio",title:"Personal Portfolio",tag:"HTML + CSS",level:"Beginner",time:"4–6 hours",description:"Showcase your introduction, skills, projects, and contact details in a responsive site.",skills:["Semantic HTML","Responsive CSS","Accessibility"],tasks:["Create page sections","Style for mobile screens","Add project cards","Publish the portfolio"]},
+ {id:"quiz",title:"Mini Quiz App",tag:"React",level:"Beginner+",time:"5–7 hours",description:"Create a quiz with answer choices, score tracking, and a restart button.",skills:["Components","Props","State"],tasks:["Create question data","Build answer buttons","Track the score","Add a results screen"]},
+ {id:"weather",title:"Weather Dashboard",tag:"API practice",level:"Intermediate",time:"5–8 hours",description:"Practise loading, empty, and error states in a simple weather-style dashboard.",skills:["Async state","API handling","Error UI"],tasks:["Design the search form","Add loading feedback","Show empty and error states","Display result cards"]}
+];
