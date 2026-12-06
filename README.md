@@ -20,22 +20,22 @@ HYRA Nova is a student-focused career development and productivity platform buil
 ## 🖥️ Website Preview
 
 ### 🏠 Home Page
-![Home Page](HYRA%20Screenshorts/home.png)
+![Home Page](HYRA%20Screenshorts/home.png.png)
 
 ### 🔍 Explore
-![Explore Page](HYRA%20Screenshorts/explore.png)
+![Explore Page](HYRA%20Screenshorts/explore.png.png)
 
 ### 🧭 Career Compass
-![Career Compass](HYRA%20Screenshorts/career-compass.png)
+![Career Compass](HYRA%20Screenshorts/carrercompass.png.png)
 
 ### 💡 Project Lab
-![Project Lab](HYRA%20Screenshorts/project-lab.png)
+*Screenshot coming soon!*
 
 ### 📄 Resume Studio
-![Resume Studio](HYRA%20Screenshorts/resume-studio.png)
+![Resume Studio](HYRA%20Screenshorts/resume.png.png)
 
 ### 📊 Dashboard
-![Dashboard](HYRA%20Screenshorts/dashboard.png)
+![Dashboard](HYRA%20Screenshorts/dashboard.png.png)
 
 ---
 
