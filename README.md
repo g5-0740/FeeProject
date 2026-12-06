@@ -1,35 +1,75 @@
-# HYRA Nova — FEE Project
+# ✨ HYRA NOVA
 
-A student-first job and internship portal prototype built with React, React Router, Context API, and CSS.
+### Your Career. Your Projects. Your Future.
 
-## Features
-- Responsive multi-page single-page app with React Router
-- Context API + localStorage for shared profile, saved opportunities, roadmap, projects and application tracker
-- Searchable/filterable sample internship listings
-- Career Compass with skill gap and interactive roadmap
-- Project Lab with checklists
-- Resume Studio with controlled form and printable resume preview
-- Dashboard and application status updates
-- Loading/error-state demo in the opportunity page can be extended for real API data
+HYRA Nova is a student-focused career development and productivity platform built using React. It brings career exploration, project management, resume building, and personal progress tracking together in one place.
 
-## Run locally
-1. Install Node.js LTS from https://nodejs.org/
-2. Extract the folder.
-3. Open a terminal inside `HYRA-Nova`.
-4. Run `npm install`
-5. Run `npm run dev`
-6. Open the local URL Vite prints (usually http://localhost:5173).
+---
 
-## Important
-- Listings are sample/demo data, not live vacancies. External application URLs are placeholders.
-- Eligibility is a basic demo check, not a guarantee of eligibility.
-- There is no backend, real authentication, or real company verification.
-- Resume Studio uses the browser print dialog; select “Save as PDF” to export.
+## 🌟 Features
 
-## FEE syllabus mapping
-- React + reusable components: `src/components` and `src/pages`
-- React Router: `src/App.jsx`
-- Context API/global state: `src/context/HyraContext.jsx`
-- Local state and form validation: `src/pages/CareerCompass.jsx`, `src/pages/ResumeStudio.jsx`
-- Filtering and state-driven UI: `src/pages/Explore.jsx`
-- Responsive CSS: `src/styles.css`
+- 🏠 **Home:** An overview of the platform.
+- 🔍 **Explore:** Discover opportunities and resources.
+- 🧭 **Career Compass:** Explore career paths and track your goals.
+- 💡 **Project Lab:** Organise and manage projects.
+- 📄 **Resume Studio:** Create and manage professional resumes.
+- 📊 **Dashboard:** Monitor personal progress and activities.
+
+---
+
+## 🖥️ Website Preview
+
+### 🏠 Home Page
+![Home Page](HYRA%20Screenshorts/home.png)
+
+### 🔍 Explore
+![Explore Page](HYRA%20Screenshorts/explore.png)
+
+### 🧭 Career Compass
+![Career Compass](HYRA%20Screenshorts/career-compass.png)
+
+### 💡 Project Lab
+![Project Lab](HYRA%20Screenshorts/project-lab.png)
+
+### 📄 Resume Studio
+![Resume Studio](HYRA%20Screenshorts/resume-studio.png)
+
+### 📊 Dashboard
+![Dashboard](HYRA%20Screenshorts/dashboard.png)
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- CSS
+- React Router
+- Vite
+- Lucide React
+
+---
+
+## 🚀 Run Locally
+
+1. Clone this repository.
+2. Navigate to the HYRA Nova project folder.
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+---
+
+## 👩‍💻 Project
+
+**HYRA NOVA** — A platform designed to help students organise their career journey, projects, and professional growth.
