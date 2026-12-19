@@ -25,7 +25,6 @@
 4. 📄 Resume Studio: Provides a workspace to prepare resume content.
 5. 📊 Dashboard & Application Tracker: Helps users view career activities and organise their applications.
 
----
 
 # 🧩 JavaScript Concepts Used in HYRA
 
