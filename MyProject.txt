@@ -1,0 +1,58 @@
+# ✨ HYRA NOVA – Career, Made Clear 🚀
+
+## 1. What is the project? 💡
+
+- HYRA NOVA is a student-focused career preparation and internship exploration platform.
+- It is developed using **HTML, CSS, JavaScript and React.js**.
+- It brings career planning, skill development, project ideas, resume preparation and application tracking together.
+- It provides students with one organised platform to plan their career journey.
+- Its main aim is to help students understand where to start and what to do next.
+
+## 2. What is the use of the project? 🎯
+
+- 🔍 Opportunity Discovery: Helps students explore jobs and internships.
+- 🧭 Career Guidance:  Helps students plan career goals and identify required skills.
+- 💻 Practical Learning: Provides project ideas to improve technical skills.
+- 📄 Resume Preparation: Helps students prepare and organise resume content.
+- 📊 Progress Tracking: Helps students organise applications and review career activities.
+- 🌟 Convenience:  Brings different career-related activities together in one place.
+
+## 3. Five functionalities of the project ⚙️
+
+1. 🔍 Explore:  Allows users to browse jobs and internship opportunities.
+2. 🧭 Career Compass: Helps users plan career goals, skills and next steps.
+3. 💻 Project Lab: Provides project ideas to build practical experience and portfolios.
+4. 📄 Resume Studio: Provides a workspace to prepare resume content.
+5. 📊 Dashboard & Application Tracker: Helps users view career activities and organise their applications.
+
+---
+
+# 🧩 JavaScript Concepts Used in HYRA
+
+## 4. Where are JavaScript array methods used? 
+
+- Destructuring: Used to extract values from objects.  
+  Example: Extracting `savedIds`, `profile` and functions like `toggleSaved` from the HYRA context.
+
+- Search: Used in the Explore section to find opportunities by job title, role or company.
+
+- Sort: Used to arrange opportunities, for example, by most recent.
+
+- map(): Used to display multiple job or internship cards from an array of opportunity data.
+
+- filter(): Used to display opportunities matching selected skills or conditions.  
+  Example: Showing jobs that match a user's skills.
+
+- reduce(): Combines array values into one result.  
+  Example: Calculating the total number of applications from application data. *(Use this example only if the method is present in your code.)*
+
+- slice(): Extracts a portion of an array.  
+  Example: Displaying only a limited number of recommended opportunities. *(Use this example only if the method is present in your code.)*
+
+## 5. Technical implementation checklist ✅
+
+- 🛣️ Routing React Router is used to navigate between Home, Explore, Career Compass, Project Lab, Resume Studio and Dashboard.
+- 🔔 Notifications: Toast notifications provide feedback when users perform actions, such as adding an opportunity to the application tracker.
+- 🌐 Global State Management: Context API shares common data and functions between different components.
+- 💾 Data Storage: LocalStorage is used to save supported user data in the browser.
+- 🗄️ Database Connection: A backend database connection is not implemented in the current version. It is part of the future scope.
