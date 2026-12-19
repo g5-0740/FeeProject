@@ -1,3 +1,16 @@
+
+
+# 💜 HYRA — Internship Portal
+
+<p align="center">
+  Discover Opportunities. Build Skills. Shape Your Future.
+</p>
+
+<p align="center">
+  🚀 Live Website:-  [Visit HYRA](https://hyra-internship-portal.vercel.app/)
+</p>
+
+
 #About the Project
 
 HYRA is a student-focused internship and career development portal designed to help students explore professional opportunities, discover career paths, manage projects, and prepare for their future.
