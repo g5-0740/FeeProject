@@ -1,50 +1,76 @@
-# HYRA Nova — FEE Project
+#About the Project
 
-A student-first job and internship portal prototype built with React, React Router, Context API, and CSS.
+HYRA is a student-focused internship and career development portal designed to help students explore professional opportunities, discover career paths, manage projects, and prepare for their future.
 
-## Features
-- Responsive multi-page single-page app with React Router
-- Context API + localStorage for shared profile, saved opportunities, roadmap, projects and application tracker
-- Searchable/filterable sample internship listings
-- Career Compass with skill gap and interactive roadmap
-- Project Lab with checklists
-- Resume Studio with controlled form and printable resume preview
-- Dashboard and application status updates
-- Loading/error-state demo in the opportunity page can be extended for real API data
+It brings essential career-building tools together in one platform, making the journey from academics to professional life easier and more organised.
 
-## Run locally
-1. Install Node.js LTS from https://nodejs.org/
-2. Extract the folder.
-3. Open a terminal inside `HYRA-Nova`.
-4. Run `npm install`
-5. Run `npm run dev`
-6. Open the local URL Vite prints (usually http://localhost:5173).
+✨ Key Features
 
-## Important
-- Listings are sample/demo data, not live vacancies. External application URLs are placeholders.
-- Eligibility is a basic demo check, not a guarantee of eligibility.
-- There is no backend, real authentication, or real company verification.
-- Resume Studio uses the browser print dialog; select “Save as PDF” to export.
+🏠 Home: Interactive platform overview.
 
-## FEE syllabus mapping
-- React + reusable components: `src/components` and `src/pages`
-- React Router: `src/App.jsx`
-- Context API/global state: `src/context/HyraContext.jsx`
-- Local state and form validation: `src/pages/CareerCompass.jsx`, `src/pages/ResumeStudio.jsx`
-- Filtering and state-driven UI: `src/pages/Explore.jsx`
-- Responsive CSS: `src/styles.css`
+🔍 Explore: Discover internship opportunities.
 
-## Local backend and database setup
+🧭 Career Compass: Explore career paths and goals.
 
-1. Install Node.js and MySQL Server.
-2. In MySQL Workbench, open and execute `database/hyra_db.sql` to create `hyra_db` and its six tables.
-3. Copy `backend/.env.example` to `backend/.env`.
-4. In `backend/.env`, replace the placeholder in `DB_PASSWORD` with your own local MySQL password. Never share this file or commit it to GitHub.
-5. From the project root, run `npm install`.
-6. Start the frontend with `npm run dev`.
-7. In a second terminal, start the backend with `npm run backend`.
-8. Test `http://localhost:5000/` and `http://localhost:5000/api/db-test`.
+💡 Project Lab: Manage project ideas.
 
-The SQL script creates the schema only. It does not create a user account or insert sample data. It uses `IF NOT EXISTS`, so it will not overwrite existing tables.
+📄 Resume Studio: Build and improve resumes.
 
-A new project folder does not reset your MySQL root password. If the database test reports `Access denied`, the password in your private `backend/.env` must match the password accepted by the MySQL Server instance at the configured host and port.
+📊 Dashboard: Centralised career activity overview.
+
+🗄️ Database Integration: MySQL database connected through a Node.js backend.
+
+🛠️ Tech Stack
+
+Frontend
+
+Backend
+
+Database & Tools
+
+React.js
+
+Node.js
+
+MySQL
+
+JavaScript
+
+Express.js
+
+MySQL Workbench
+
+HTML & CSS
+
+Git & GitHub
+
+Vite
+
+# Clone the repository
+git clone https://github.com/g5-0740/FeeProject.git
+
+# Navigate to the project
+cd FeeProject
+
+# Install dependencies
+npm install
+
+# Start the frontend
+npm run dev
+
+🔮 Future Scope
+
+Student authentication and registration.
+
+Recruiter and company dashboards.
+
+Internship application tracking.
+
+AI-powered career recommendations.
+
+Cloud database integration.
+
+
+
+
+
